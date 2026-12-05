@@ -1,6 +1,6 @@
 
 
-# Chocolate Sales Data Analysis Project
+# Chocolate Sales Analysis Project
 
 **Course:** CPC152 Foundations and Programming for Data Analytics\
 **University:** School of Computer Sciences, Universiti Sains Malaysia (USM)\
